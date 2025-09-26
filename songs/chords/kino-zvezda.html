@@ -1,0 +1,149 @@
+<!DOCTYPE html>
+<html lang="ru">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0"/>
+  <title>Звезда по имени Солнце – Кино | Аккорды</title>
+  <link rel="stylesheet" href="../../assets/css/style.css" />
+  <script>
+    function goBackToChords() {
+      const saved = sessionStorage.getItem('lastChordsFilters');
+      if (saved) {
+        const { search, filters } = JSON.parse(saved);
+        let url = '../../chords/index.html';
+        const params = new URLSearchParams();
+        if (search) params.set('q', search);
+        Object.entries(filters).forEach(([key, values]) => {
+          if (values.length > 0) params.set(key, values.join(','));
+        });
+        if (params.toString()) url += '?' + params.toString();
+        window.location.href = url;
+      } else {
+        window.location.href = '../../chords/index.html';
+      }
+    }
+    window.addEventListener('load', () => {
+      if (document.referrer.includes('/chords/')) {
+        const url = new URL(document.referrer);
+        const search = url.searchParams.get('q') || '';
+        const filters = { theme: [], performer: [] };
+        ['theme', 'performer'].forEach(key => {
+          const val = url.searchParams.get(key);
+          if (val) filters[key] = val.split(',');
+        });
+        sessionStorage.setItem('lastChordsFilters', JSON.stringify({ search, filters }));
+      }
+    });
+  </script>
+</head>
+<body>
+  <header class="global-nav">
+    <a href="../../tabs/index.html" class="nav-link">Табы для гитары</a>
+    <a href="../../chords/index.html" class="nav-link active">Аккорды для песен</a>
+  </header>
+
+  <main class="song-page">
+    <button onclick="goBackToChords()" class="back-button">← Назад к песням</button>
+    <h1>Звезда по имени Солнце</h1>
+    <p class="song-meta">Исполнитель: Кино</p>
+
+    <div class="lyrics-container">
+      <div class="lyrics-line">
+        <span class="chord-word"><span class="chord">Am</span><span class="word">Белый </span></span>
+        снег, серый лед,
+      </div>
+      <div class="lyrics-line">
+        На
+        <span class="chord-word"><span class="chord">С</span><span class="word">растрескавшейся </span></span>
+        земле.
+      </div>
+      <div class="lyrics-line">
+        <span class="chord-word"><span class="chord">Dm</span><span class="word">Одеялом </span></span>
+        лоскутным на ней -
+      </div>
+      <div class="lyrics-line">
+        <span class="chord-word"><span class="chord">G</span><span class="word">Город </span></span>
+        в дорожной петле.
+      </div>
+
+
+
+      <div class="lyrics-line">
+        <span class="chord-word"><span class="chord">Am</span><span class="word">А над </span></span>
+        городом плывут облака,
+      </div>
+      <div class="lyrics-line"> 
+        <span class="chord-word"><span class="chord">С</span><span class="word">Закрывая  </span></span>
+        небесный свет.
+      </div>
+      <div class="lyrics-line">
+        <span class="chord-word"><span class="chord">Am</span><span class="word">А над </span></span>
+        городом - желтый дым,
+      </div>
+      <div class="lyrics-line"> 
+        <span class="chord-word"><span class="chord">С</span><span class="word">Городу </span></span>
+        две тысячи лет,
+      </div>
+      <div class="lyrics-line">
+        <span class="chord-word"><span class="chord">Dm</span><span class="word">Прожитых </span></span>
+         под светом Звезды
+      </div>
+      <div class="lyrics-line">
+        По имени
+        <span class="chord-word"><span class="chord">G</span><span class="word">Солнце... </span></span> 
+      </div>
+ <div class="lyrics-line">
+         <br>
+      </div>
+
+      <div class="lyrics-line">
+        <span class="chord-word"><span class="chord">Am</span><span class="word">И две </span></span>
+        тысячи лет - война,
+      </div>
+      <div class="lyrics-line"> 
+        <span class="chord-word"><span class="chord">С</span><span class="word">Война без </span></span>
+         особых причин.
+      </div>
+      <div class="lyrics-line">
+        <span class="chord-word"><span class="chord">Dm</span><span class="word">Война  </span></span>
+         - дело молодых,
+      </div>
+      <div class="lyrics-line"> 
+        <span class="chord-word"><span class="chord">G</span><span class="word">Лекарство </span></span>
+        против морщин. 
+      </div> 
+
+      <div class="lyrics-line">
+        <span class="chord-word"><span class="chord">Am</span><span class="word">Красная, </span></span>
+        красная кровь -
+      </div>
+      <div class="lyrics-line"> 
+        Через час
+        <span class="chord-word"><span class="chord">С</span><span class="word">уже </span></span>
+        просто земля
+      </div>
+      <div class="lyrics-line">
+        <span class="chord-word"><span class="chord">Dm</span><span class="word">Через   </span></span>
+          два на ней цветы и трава,
+      </div>
+      <div class="lyrics-line"> 
+        <span class="chord-word"><span class="chord">G</span><span class="word">Через  </span></span>
+         три она снова жива
+      </div>
+
+      <div class="lyrics-line">
+        <span class="chord-word"><span class="chord">Dm</span><span class="word">И согрета </span></span>
+           лучами Звезды
+      </div>
+      <div class="lyrics-line">
+        По имени
+        <span class="chord-word"><span class="chord">G</span><span class="word">Солнце... </span></span> 
+      </div>
+
+
+
+      
+    </div>
+  </main>
+</body>
+</html>

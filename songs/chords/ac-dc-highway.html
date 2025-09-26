@@ -1,0 +1,223 @@
+<!DOCTYPE html>
+<html lang="ru">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0"/>
+  <title>Highway to Hell – AC/DC | Аккорды</title>
+  <link rel="stylesheet" href="../../assets/css/style.css" />
+  <script>
+    function goBackToChords() {
+      const saved = sessionStorage.getItem('lastChordsFilters');
+      if (saved) {
+        const { search, filters } = JSON.parse(saved);
+        let url = '../../chords/index.html';
+        const params = new URLSearchParams();
+        if (search) params.set('q', search);
+        Object.entries(filters).forEach(([key, values]) => {
+          if (values.length > 0) params.set(key, values.join(','));
+        });
+        if (params.toString()) url += '?' + params.toString();
+        window.location.href = url;
+      } else {
+        window.location.href = '../../chords/index.html';
+      }
+    }
+    window.addEventListener('load', () => {
+      if (document.referrer.includes('/chords/')) {
+        const url = new URL(document.referrer);
+        const search = url.searchParams.get('q') || '';
+        const filters = { theme: [], performer: [] };
+        ['theme', 'performer'].forEach(key => {
+          const val = url.searchParams.get(key);
+          if (val) filters[key] = val.split(',');
+        });
+        sessionStorage.setItem('lastChordsFilters', JSON.stringify({ search, filters }));
+      }
+    });
+  </script>
+</head>
+<body>
+  <header class="global-nav">
+    <a href="../../tabs/index.html" class="nav-link">Табы для гитары</a>
+    <a href="../../chords/index.html" class="nav-link active">Аккорды для песен</a>
+  </header>
+
+  <main class="song-page">
+    <button onclick="goBackToChords()" class="back-button">← Назад к песням</button>
+    <h1>Highway to Hell</h1>
+    <p class="song-meta">Исполнитель: AC/DC</p>
+
+    <div class="lyrics-container">
+     <!-- Куплет 1 -->
+<div class="lyrics-line">
+  <span class="chord-word"><span class="chord">A</span><span class="word">Living </span></span>
+  <span class="chord-word"><span class="chord">D</span><span class="word">easy, </span></span>
+  <span class="chord-word"><span class="chord">G</span><span class="word">living </span></span>
+  <span class="chord-word"><span class="chord">D</span><span class="word">free</span></span>
+</div>
+
+<div class="lyrics-line">
+  <span class="chord-word"><span class="chord">A</span><span class="word">Season </span></span>
+  <span class="chord-word"><span class="chord">D</span><span class="word">ticket </span></span>
+  <span class="chord-word"><span class="chord">G</span><span class="word">on a one-way </span></span>
+  <span class="chord-word"><span class="chord">D</span><span class="word">ride</span></span>
+</div>
+
+<div class="lyrics-line">
+  <span class="chord-word"><span class="chord">A</span><span class="word">Asking </span></span>
+  <span class="chord-word"><span class="chord">D</span><span class="word">nothing, </span></span>
+  <span class="chord-word"><span class="chord">G</span><span class="word">leave me </span></span>
+  <span class="chord-word"><span class="chord">D</span><span class="word">be</span></span>
+</div>
+
+<div class="lyrics-line">
+  <span class="chord-word"><span class="chord">A</span><span class="word">Taking </span></span>
+  <span class="chord-word"><span class="chord">D</span><span class="word">everything </span></span>
+  <span class="chord-word"><span class="chord">G</span><span class="word">in my </span></span>
+  <span class="chord-word"><span class="chord">D</span><span class="word">stride</span></span>
+</div>
+
+<div class="lyrics-line">
+  <span class="chord-word"><span class="chord">A</span><span class="word">Don't need </span></span>
+  <span class="chord-word"><span class="chord">D</span><span class="word">reason, </span></span>
+  <span class="chord-word"><span class="chord">G</span><span class="word">don't need </span></span>
+  <span class="chord-word"><span class="chord">D</span><span class="word">rhyme</span></span>
+</div>
+
+<div class="lyrics-line">
+  <span class="chord-word"><span class="chord">A</span><span class="word">Ain't nothing </span></span>
+  <span class="chord-word"><span class="chord">D</span><span class="word">I would </span></span>
+  <span class="chord-word"><span class="chord">G</span><span class="word">rather </span></span>
+  <span class="chord-word"><span class="chord">D</span><span class="word">do</span></span>
+</div>
+
+<div class="lyrics-line">
+  <span class="chord-word"><span class="chord">A</span><span class="word">Going </span></span>
+  <span class="chord-word"><span class="chord">D</span><span class="word">down, </span></span>
+  <span class="chord-word"><span class="chord">G</span><span class="word">party </span></span>
+  <span class="chord-word"><span class="chord">D</span><span class="word">time</span></span>
+</div>
+
+<div class="lyrics-line">
+  <span class="chord-word"><span class="chord">A</span><span class="word">My friends </span></span>
+  <span class="chord-word"><span class="chord">E</span><span class="word">are gonna be there too</span></span>
+</div>
+
+<!-- Припев -->
+<div class="lyrics-line">
+  <span class="chord-word"><span class="chord">A</span><span class="word">I'm on the </span></span>
+  <span class="chord-word"><span class="chord">D</span><span class="word">highway </span></span>
+  <span class="chord-word"><span class="chord">G</span><span class="word">to </span></span>
+  <span class="chord-word"><span class="chord">D</span><span class="word">hell</span></span>
+</div>
+
+<div class="lyrics-line">
+  <span class="chord-word"><span class="chord">A</span><span class="word">I'm on the </span></span>
+  <span class="chord-word"><span class="chord">D</span><span class="word">highway </span></span>
+  <span class="chord-word"><span class="chord">G</span><span class="word">to </span></span>
+  <span class="chord-word"><span class="chord">D</span><span class="word">hell</span></span>
+</div>
+
+<div class="lyrics-line">
+  <span class="chord-word"><span class="chord">A</span><span class="word">Highway </span></span>
+  <span class="chord-word"><span class="chord">D</span><span class="word">to </span></span>
+  <span class="chord-word"><span class="chord">G</span><span class="word">hell</span></span>
+  <span class="chord-word"><span class="chord">D</span><span class="word"></span></span>
+</div>
+
+<div class="lyrics-line">
+  <span class="chord-word"><span class="chord">A</span><span class="word">I'm on the </span></span>
+  <span class="chord-word"><span class="chord">G</span><span class="word">highway </span></span>
+  <span class="chord-word"><span class="chord">D</span><span class="word">to </span></span>
+  <span class="chord-word"><span class="chord">Dsus4</span><span class="word">hell</span></span>
+  <span class="chord-word"><span class="chord">D</span><span class="word"></span></span>
+</div>
+
+<!-- Куплет 2 -->
+<div class="lyrics-line">
+  <span class="chord-word"><span class="chord">A</span><span class="word">No stop </span></span>
+  <span class="chord-word"><span class="chord">D</span><span class="word">signs, </span></span>
+  <span class="chord-word"><span class="chord">G</span><span class="word">speed </span></span>
+  <span class="chord-word"><span class="chord">D</span><span class="word">limit</span></span>
+</div>
+
+<div class="lyrics-line">
+  <span class="chord-word"><span class="chord">A</span><span class="word">Nobody's </span></span>
+  <span class="chord-word"><span class="chord">D</span><span class="word">gonna </span></span>
+  <span class="chord-word"><span class="chord">G</span><span class="word">slow me </span></span>
+  <span class="chord-word"><span class="chord">D</span><span class="word">down</span></span>
+</div>
+
+<div class="lyrics-line">
+  <span class="chord-word"><span class="chord">A</span><span class="word">Like a </span></span>
+  <span class="chord-word"><span class="chord">D</span><span class="word">wheel, </span></span>
+  <span class="chord-word"><span class="chord">G</span><span class="word">gonna </span></span>
+  <span class="chord-word"><span class="chord">D</span><span class="word">spin it</span></span>
+</div>
+
+<div class="lyrics-line">
+  <span class="chord-word"><span class="chord">A</span><span class="word">Nobody's </span></span>
+  <span class="chord-word"><span class="chord">D</span><span class="word">gonna </span></span>
+  <span class="chord-word"><span class="chord">G</span><span class="word">mess me </span></span>
+  <span class="chord-word"><span class="chord">D</span><span class="word">round</span></span>
+</div>
+
+<div class="lyrics-line">
+  <span class="chord-word"><span class="chord">A</span><span class="word">Hey </span></span>
+  <span class="chord-word"><span class="chord">D</span><span class="word">Satan, </span></span>
+  <span class="chord-word"><span class="chord">G</span><span class="word">payed my </span></span>
+  <span class="chord-word"><span class="chord">D</span><span class="word">dues</span></span>
+</div>
+
+<div class="lyrics-line">
+  <span class="chord-word"><span class="chord">A</span><span class="word">Playing </span></span>
+  <span class="chord-word"><span class="chord">D</span><span class="word">in a </span></span>
+  <span class="chord-word"><span class="chord">G</span><span class="word">rocking </span></span>
+  <span class="chord-word"><span class="chord">D</span><span class="word">band</span></span>
+</div>
+
+<div class="lyrics-line">
+  <span class="chord-word"><span class="chord">A</span><span class="word">Hey </span></span>
+  <span class="chord-word"><span class="chord">D</span><span class="word">Momma, </span></span>
+  <span class="chord-word"><span class="chord">G</span><span class="word">look at </span></span>
+  <span class="chord-word"><span class="chord">D</span><span class="word">me</span></span>
+</div>
+
+<div class="lyrics-line">
+  <span class="chord-word"><span class="chord">A</span><span class="word">I'm on my way </span></span>
+  <span class="chord-word"><span class="chord">E</span><span class="word">to the promised land</span></span>
+</div>
+
+<!-- Припев (повтор) -->
+<div class="lyrics-line">
+  <span class="chord-word"><span class="chord">A</span><span class="word">I'm on the </span></span>
+  <span class="chord-word"><span class="chord">D</span><span class="word">highway </span></span>
+  <span class="chord-word"><span class="chord">G</span><span class="word">to </span></span>
+  <span class="chord-word"><span class="chord">D</span><span class="word">hell</span></span>
+</div>
+
+<div class="lyrics-line">
+  <span class="chord-word"><span class="chord">A</span><span class="word">I'm on the </span></span>
+  <span class="chord-word"><span class="chord">D</span><span class="word">highway </span></span>
+  <span class="chord-word"><span class="chord">G</span><span class="word">to </span></span>
+  <span class="chord-word"><span class="chord">D</span><span class="word">hell</span></span>
+</div>
+
+<div class="lyrics-line">
+  <span class="chord-word"><span class="chord">A</span><span class="word">Highway </span></span>
+  <span class="chord-word"><span class="chord">D</span><span class="word">to </span></span>
+  <span class="chord-word"><span class="chord">G</span><span class="word">hell</span></span>
+  <span class="chord-word"><span class="chord">D</span><span class="word"></span></span>
+</div>
+
+<div class="lyrics-line">
+  <span class="chord-word"><span class="chord">A</span><span class="word">I'm on the </span></span>
+  <span class="chord-word"><span class="chord">G</span><span class="word">highway </span></span>
+  <span class="chord-word"><span class="chord">D</span><span class="word">to </span></span>
+  <span class="chord-word"><span class="chord">Dsus4</span><span class="word">hell</span></span>
+  <span class="chord-word"><span class="chord">D</span><span class="word"></span></span>
+</div>
+
+  </main>
+</body>
+</html>

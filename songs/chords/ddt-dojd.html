@@ -1,0 +1,162 @@
+<!DOCTYPE html>
+<html lang="ru">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0"/>
+  <title>Дождь – ДДТ | Аккорды</title>
+  <link rel="stylesheet" href="../../assets/css/style.css" />
+  <script>
+    function goBackToChords() {
+      const saved = sessionStorage.getItem('lastChordsFilters');
+      if (saved) {
+        const { search, filters } = JSON.parse(saved);
+        let url = '../../chords/index.html';
+        const params = new URLSearchParams();
+        if (search) params.set('q', search);
+        Object.entries(filters).forEach(([key, values]) => {
+          if (values.length > 0) params.set(key, values.join(','));
+        });
+        if (params.toString()) url += '?' + params.toString();
+        window.location.href = url;
+      } else {
+        window.location.href = '../../chords/index.html';
+      }
+    }
+    window.addEventListener('load', () => {
+      if (document.referrer.includes('/chords/')) {
+        const url = new URL(document.referrer);
+        const search = url.searchParams.get('q') || '';
+        const filters = { theme: [], performer: [] };
+        ['theme', 'performer'].forEach(key => {
+          const val = url.searchParams.get(key);
+          if (val) filters[key] = val.split(',');
+        });
+        sessionStorage.setItem('lastChordsFilters', JSON.stringify({ search, filters }));
+      }
+    });
+  </script>
+</head>
+<body>
+  <header class="global-nav">
+    <a href="../../tabs/index.html" class="nav-link">Табы для гитары</a>
+    <a href="../../chords/index.html" class="nav-link active">Аккорды для песен</a>
+  </header>
+
+  <main class="song-page">
+    <button onclick="goBackToChords()" class="back-button">← Назад к песням</button>
+    <h1>Дождь</h1>
+    <p class="song-meta">Исполнитель: ДДТ</p>
+
+    <div class="lyrics-container">
+      <div class="lyrics-line">
+        <span class="chord-word"><span class="chord">Am</span><span class="word">Дождь. </span></span>
+        Звонкой пеленой 
+      </div>
+      <div class="lyrics-line">
+        наполнил 
+        <span class="chord-word"><span class="chord">E</span><span class="word"> небо майский дождь </span></span>
+        <span class="chord-word"><span class="chord">Am</span><span class="word"> </span></span>
+        <span class="chord-word"><span class="chord">Am/C</span><span class="word"> </span></span>
+      </div> 
+      <div class="lyrics-line">
+        <span class="chord-word"><span class="chord">Dm</span><span class="word">Гром </span></span>
+        прогремел по крышам, 
+      </div>
+      <div class="lyrics-line">
+        <span class="chord-word"><span class="chord">E</span><span class="word"> распугал  </span></span>
+        всех кошек гром.
+        <span class="chord-word"><span class="chord">Am</span><span class="word"> </span></span>
+        <span class="chord-word"><span class="chord">Am/C</span><span class="word"> </span></span>
+      </div>
+      <div class="lyrics-line"> 
+        Я открыл
+        <span class="chord-word"><span class="chord">F</span><span class="word">окно </span></span>
+        и веселый ветер 
+        <span class="chord-word"><span class="chord">Dm</span><span class="word"> </span></span>
+      </div>
+       <div class="lyrics-line">
+        <span class="chord-word"><span class="chord">E</span><span class="word">разметал </span></span>
+         все на 
+        <span class="chord-word"><span class="chord">Am</span><span class="word"> столе</span></span>
+      </div>
+       <div class="lyrics-line">
+        Глупые 
+        <span class="chord-word"><span class="chord">F</span><span class="word">стихи </span></span>
+        что писал я
+      </div>
+       <div class="lyrics-line">
+        <span class="chord-word"><span class="chord">Dm</span><span class="word">в душной</span></span>
+        <span class="chord-word"><span class="chord">E</span><span class="word">и унылой  </span></span> 
+        <span class="chord-word"><span class="chord">Am</span><span class="word"> пустоте</span></span>
+      </div>
+      <div class="lyrics-line">
+        <span class="chord-word"><span class="chord">Am Am/C Dm E</span><span class="word"></span></span> 
+      </div>
+
+
+
+ <div class="lyrics-line">
+         <br>
+      </div>
+
+
+
+
+      <div class="lyrics-line">
+        <span class="chord-word"><span class="chord">Am</span><span class="word">Грянул  </span></span>
+        майский гром и веселье
+      </div>
+      <div class="lyrics-line">
+        наполнил 
+        <span class="chord-word"><span class="chord">Dm</span><span class="word"> бурною </span></span>
+        <span class="chord-word"><span class="chord">E</span><span class="word"> пьянящею </span></span>
+        <span class="chord-word"><span class="chord">Am</span><span class="word"> волной</span></span>
+      </div> 
+      <div class="lyrics-line">
+        <span class="chord-word"><span class="chord">Am/C</span><span class="word">Окатило: </span></span>
+        <span class="chord-word"><span class="chord">Dm</span><span class="word">"Эй, вставай-ка </span></span>
+        
+      </div>
+      <div class="lyrics-line">
+        <span class="chord-word"><span class="chord">E</span><span class="word"> и попрыгай   </span></span>
+         вслед за мной"
+        <span class="chord-word"><span class="chord">Am</span><span class="word"> </span></span> 
+      </div>
+      <div class="lyrics-line"> 
+        Выходи во
+        <span class="chord-word"><span class="chord">F</span><span class="word">двор  </span></span>
+        и по лужам
+        <span class="chord-word"><span class="chord">Dm</span><span class="word"> бегай</span></span>
+      </div>
+       <div class="lyrics-line">
+        хоть до
+        <span class="chord-word"><span class="chord">E</span><span class="word">самого  </span></span>
+         все на 
+        <span class="chord-word"><span class="chord">Am</span><span class="word"> утра.</span></span>
+      </div>
+       <div class="lyrics-line">
+        Посмотри  
+        <span class="chord-word"><span class="chord">F</span><span class="word">как  </span></span>
+        носится 
+        <span class="chord-word"><span class="chord">Dm</span><span class="word">смешная</span></span>
+
+      </div>
+
+      <div class="lyrics-line">  
+        <span class="chord-word"><span class="chord">E</span><span class="word">и святая </span></span>
+        носится 
+        <span class="chord-word"><span class="chord">Am</span><span class="word">детвора</span></span>
+      </div>
+ 
+      <div class="lyrics-line">
+        <span class="chord-word"><span class="chord">Am Am/C Dm E</span><span class="word"></span></span> 
+      </div>
+
+
+
+
+      
+    </div>
+  </main>
+</body>
+</html>

@@ -1,0 +1,179 @@
+<!DOCTYPE html>
+<html lang="ru">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0"/>
+  <title>Камнем по голове – Король и шут | Аккорды</title>
+  <link rel="stylesheet" href="../../assets/css/style.css" />
+  <script>
+    function goBackToChords() {
+      const saved = sessionStorage.getItem('lastChordsFilters');
+      if (saved) {
+        const { search, filters } = JSON.parse(saved);
+        let url = '../../chords/index.html';
+        const params = new URLSearchParams();
+        if (search) params.set('q', search);
+        Object.entries(filters).forEach(([key, values]) => {
+          if (values.length > 0) params.set(key, values.join(','));
+        });
+        if (params.toString()) url += '?' + params.toString();
+        window.location.href = url;
+      } else {
+        window.location.href = '../../chords/index.html';
+      }
+    }
+    window.addEventListener('load', () => {
+      if (document.referrer.includes('/chords/')) {
+        const url = new URL(document.referrer);
+        const search = url.searchParams.get('q') || '';
+        const filters = { theme: [], performer: [] };
+        ['theme', 'performer'].forEach(key => {
+          const val = url.searchParams.get(key);
+          if (val) filters[key] = val.split(',');
+        });
+        sessionStorage.setItem('lastChordsFilters', JSON.stringify({ search, filters }));
+      }
+    });
+  </script>
+</head>
+<body>
+  <header class="global-nav">
+    <a href="../../tabs/index.html" class="nav-link">Табы для гитары</a>
+    <a href="../../chords/index.html" class="nav-link active">Аккорды для песен</a>
+  </header>
+
+  <main class="song-page">
+    <button onclick="goBackToChords()" class="back-button">← Назад к песням</button>
+    <h1>Камнем по голове</h1>
+    <p class="song-meta">Исполнитель: Король и шут</p>
+
+    <div class="lyrics-container">
+     <!-- Куплет 1 -->
+<div class="lyrics-line">
+  <span class="chord-word"><span class="chord">Am</span><span class="word">В провинциальном </span></span>
+  <span class="chord-word"><span class="chord"></span><span class="word">городке</span></span>
+</div>
+
+<div class="lyrics-line">
+  <span class="chord-word"><span class="chord">F</span><span class="word">Был праздник, музыка </span></span>
+  <span class="chord-word"><span class="chord"></span><span class="word">звучала,</span></span>
+</div>
+
+<div class="lyrics-line">
+  <span class="chord-word"><span class="chord">Dm</span><span class="word">Но вот в ликующей </span></span>
+  <span class="chord-word"><span class="chord"></span><span class="word">толпе</span></span>
+</div>
+
+<div class="lyrics-line">
+  <span class="chord-word"><span class="chord">E</span><span class="word">Возник зловещий лик </span></span>
+  <span class="chord-word"><span class="chord"></span><span class="word">бродяги.</span></span>
+</div>
+
+<div class="lyrics-line">
+  <span class="chord-word"><span class="chord">Am</span><span class="word">Он шёл, как будто бы </span></span>
+  <span class="chord-word"><span class="chord"></span><span class="word">один,</span></span>
+</div>
+
+<div class="lyrics-line">
+  <span class="chord-word"><span class="chord">F</span><span class="word">Толпа его не </span></span>
+  <span class="chord-word"><span class="chord"></span><span class="word">замечала.</span></span>
+</div>
+
+<div class="lyrics-line">
+  <span class="chord-word"><span class="chord">G</span><span class="word">И как-то странно на </span></span>
+  <span class="chord-word"><span class="chord"></span><span class="word">него</span></span>
+</div>
+
+<div class="lyrics-line">
+  <span class="chord-word"><span class="chord">E</span><span class="word">Смотрели местные </span></span>
+  <span class="chord-word"><span class="chord"></span><span class="word">собаки.</span></span>
+</div>
+
+<!-- Проигрыш -->
+<div class="lyrics-line">
+  <span class="chord-word"><span class="chord">A5</span><span class="word"></span></span>
+  <span class="chord-word"><span class="chord">A5</span><span class="word"></span></span>
+  <span class="chord-word"><span class="chord">F5</span><span class="word"></span></span>
+  <span class="chord-word"><span class="chord">D5</span><span class="word"></span></span>
+  <span class="chord-word"><span class="chord">D5</span><span class="word"></span></span>
+</div>
+
+<!-- Припев -->
+<div class="rhythm">Бой: ↓↓↑↑↓↑</div>
+
+<div class="lyrics-line">
+  <br>
+</div>
+
+<div class="lyrics-line">
+  <span class="chord-word"><span class="chord">Am</span><span class="word">В чёрном </span></span>
+  <span class="chord-word"><span class="chord">G</span><span class="word">цилиндре, </span></span>
+  <span class="chord-word"><span class="chord">C</span><span class="word">в наряде </span></span>
+  <span class="chord-word"><span class="chord">F</span><span class="word">старинном</span></span>
+</div>
+
+<div class="lyrics-line">
+  <span class="chord-word"><span class="chord">Dm</span><span class="word">В город на праздник </span></span>
+  <span class="chord-word"><span class="chord">E</span><span class="word">путник очень спешил.</span></span>
+</div>
+
+<div class="lyrics-line">
+  <span class="chord-word"><span class="chord">Am</span><span class="word">По горам </span></span>
+  <span class="chord-word"><span class="chord">G</span><span class="word">пробирался </span></span>
+  <span class="chord-word"><span class="chord">C</span><span class="word">и улыбался,</span></span>
+  <span class="chord-word"><span class="chord">F</span><span class="word"></span></span>
+</div>
+
+<div class="lyrics-line">
+  <span class="chord-word"><span class="chord">Dm</span><span class="word">Но камень сорвался </span></span>
+  <span class="chord-word"><span class="chord">E</span><span class="word">в пропасть с горных вершин.</span></span>
+</div>
+
+<!-- Куплет 2 -->
+<div class="lyrics-line">
+  <span class="chord-word"><span class="chord">Am</span><span class="word">Был грязный плащ на нём </span></span>
+  <span class="chord-word"><span class="chord"></span><span class="word">одет,</span></span>
+</div>
+
+<div class="lyrics-line">
+  <span class="chord-word"><span class="chord">F</span><span class="word">Цилиндр чёрный смят </span></span>
+  <span class="chord-word"><span class="chord"></span><span class="word">в гармошку.</span></span>
+</div>
+
+<div class="lyrics-line">
+  <span class="chord-word"><span class="chord">Dm</span><span class="word">Себе под ноги он </span></span>
+  <span class="chord-word"><span class="chord"></span><span class="word">глядел,</span></span>
+</div>
+
+<div class="lyrics-line">
+  <span class="chord-word"><span class="chord">E</span><span class="word">А в кулаке сжимал он </span></span>
+  <span class="chord-word"><span class="chord"></span><span class="word">маску.</span></span>
+</div>
+
+<div class="rhythm">Бой: ⇣⇣↓⇣ ⇣⇣↓⇣ ⇣↓⇣↓ ⇣⇣↓⇣</div>
+<div class="lyrics-line">
+  <br>
+</div>
+
+<div class="lyrics-line">
+  <span class="chord-word"><span class="chord">Am</span><span class="word">Но кто-то крикнул </span></span>
+  <span class="chord-word"><span class="chord"></span><span class="word">вдруг: «Привет,</span></span>
+</div>
+
+<div class="lyrics-line">
+  <span class="chord-word"><span class="chord">F</span><span class="word">Повеселился б ты </span></span>
+  <span class="chord-word"><span class="chord"></span><span class="word">немножко!</span></span>
+</div>
+
+<div class="lyrics-line">
+  <span class="chord-word"><span class="chord">G</span><span class="word">В такой весёлый </span></span>
+  <span class="chord-word"><span class="chord"></span><span class="word">светлый день</span></span>
+</div>
+
+<div class="lyrics-line">
+  <span class="chord-word"><span class="chord">E</span><span class="word">Как можно быть таким </span></span>
+  <span class="chord-word"><span class="chord"></span><span class="word">несчастным?»</span></span>
+</div>
+  </main>
+</body>
+</html>

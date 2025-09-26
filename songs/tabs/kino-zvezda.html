@@ -1,0 +1,89 @@
+<!-- <!DOCTYPE html>
+<html lang="ru">
+<head>
+  <meta charset="UTF-8" />
+  <title>Звезда по имени Солнце – Кино | Табы</title>
+  <link rel="stylesheet" href="../../assets/css/style.css" />
+  <script>
+    // Функция возврата с сохранением фильтров
+    function goBackToTabs() {
+      // Пытаемся взять referrer, но лучше — сохранённый URL
+      const backUrl = sessionStorage.getItem('tabsFiltersUrl') || '../../tabs/index.html';
+      window.location.href = backUrl;
+    }
+
+    // При загрузке — сохраняем текущий URL табов (если пришли оттуда)
+    window.addEventListener('load', () => {
+      if (document.referrer.includes('/tabs/')) {
+        sessionStorage.setItem('tabsFiltersUrl', document.referrer);
+      }
+    });
+  </script>
+</head>
+<body>
+  <header class="global-nav">
+    <a href="../../tabs/index.html" class="nav-link">Табы для гитары</a>
+    <a href="../../chords/index.html" class="nav-link">Аккорды для песен</a>
+  </header>
+
+  <main class="song-page">
+    <button onclick="goBackToTabs()" class="back-button">← Назад к табам</button>
+    <h1>Звезда по имени Солнце</h1>
+    <p class="song-meta">Исполнитель: Кино</p>
+    <img src="../../assets/images/tabs/kino-zvezda-full.jpg" alt="Табы для песни" class="tab-image">
+  </main>
+</body>
+</html> -->
+
+<!DOCTYPE html>
+<html lang="ru">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0"/>
+  <title>Звезда по имени Солнце – Кино | Табы</title>
+  <link rel="stylesheet" href="../../assets/css/style.css" />
+  <script>
+    function goBackToTabs() {
+      const saved = sessionStorage.getItem('lastSongFilters');
+      if (saved) {
+        sessionStorage.setItem('guitarTabsFilters', saved);
+      }
+      window.location.href = '../../tabs/index.html';
+    }
+  </script>
+</head>
+<body>
+  <header class="global-nav">
+    <a href="../../tabs/index.html" class="nav-link">Табы для гитары</a>
+    <a href="../../chords/index.html" class="nav-link">Аккорды для песен</a>
+  </header>
+
+  <main class="song-page">
+    <!-- Верх: кнопка, название, исполнитель (как раньше) -->
+    <div class="song-header">
+      <button onclick="goBackToTabs()" class="back-button">← Назад к табам</button>
+      <!-- <h1>Звезда по имени Солнце</h1> -->
+      <p class="song-meta">Исполнитель: Кино</p>
+    </div>
+
+    <!-- Основной макет: табы + характеристики сбоку -->
+    <div class="song-content-layout">
+      <!-- Табы (основное содержимое) -->
+      <div class="tab-display">
+        <img src="../../assets/images/tabs/kino-zvezda-full.jpg" alt="Табулатура">
+      </div>
+
+      <!-- Доп. характеристики — вынесены в сторону -->
+      <aside class="song-features-sidebar">
+        <h3>Характеристики</h3>
+        <ul>
+          <li><strong>Сложность:</strong> Начинающий</li>
+          <li><strong>Строй:</strong> Стандартный</li>
+          <li><strong>Каподастр:</strong> Без каподастра</li>
+          <li><strong>Жанр:</strong> Рок</li>
+        </ul>
+      </aside>
+    </div>
+  </main>
+</body>
+</html>

@@ -1,0 +1,46 @@
+<!DOCTYPE html>
+<html lang="ru">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0"/>
+  <title>Аккорды для песен</title>
+  <link rel="stylesheet" href="../assets/css/style.css" />
+</head>
+<body>
+  <!-- Верхнее меню -->
+  <header class="global-nav">
+    <a href="../tabs/index.html" class="nav-link">Табы для гитары</a>
+    <a href="../chords/index.html" class="nav-link active">Аккорды для песен</a>
+  </header>
+
+  <div class="page-layout">
+    <!-- Боковое меню с фильтрами -->
+    <aside class="filters-sidebar">
+      <h3>Тематика</h3>
+      <label><input type="checkbox" data-filter="theme" value="кино"> Песни из кино</label>
+      <label><input type="checkbox" data-filter="theme" value="армейские"> Армейские</label>
+      <label><input type="checkbox" data-filter="theme" value="дворовые"> Дворовые</label>
+
+      <h3>Исполнитель</h3>
+      <label><input type="checkbox" data-filter="performer" value="Кино"> Кино</label>
+      <label><input type="checkbox" data-filter="performer" value="ДДТ"> ДДТ</label>
+      <label><input type="checkbox" data-filter="performer" value="Любэ"> Любэ</label>
+      <!-- <label><input type="checkbox" data-filter="performer" value="Би-2"> Би-2</label> -->
+      <label><input type="checkbox" data-filter="performer" value="Король и Шут"> Король и Шут</label>
+      <label><input type="checkbox" data-filter="performer" value="AC/DC"> AC/DC</label>
+    </aside>
+
+    <!-- Основной контент -->
+    <main class="content">
+      <h1>Аккорды для песен</h1>
+      <input type="text" id="search-input" placeholder="Поиск по названию или исполнителю..." class="search-box">
+
+      <div class="songs-list" id="songs-list">
+        <!-- Список песен -->
+      </div>
+    </main>
+  </div>
+
+  <script src="../assets/js/chords.js"></script>
+</body>
+</html>

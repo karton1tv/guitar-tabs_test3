@@ -1,0 +1,272 @@
+<!DOCTYPE html>
+<html lang="ru">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0"/>
+  <title>Скованные одной цепью – Наутилус Помпилиус | Аккорды</title>
+  <link rel="stylesheet" href="../../assets/css/style.css" />
+  <script>
+    function goBackToChords() {
+      const saved = sessionStorage.getItem('lastChordsFilters');
+      if (saved) {
+        const { search, filters } = JSON.parse(saved);
+        let url = '../../chords/index.html';
+        const params = new URLSearchParams();
+        if (search) params.set('q', search);
+        Object.entries(filters).forEach(([key, values]) => {
+          if (values.length > 0) params.set(key, values.join(','));
+        });
+        if (params.toString()) url += '?' + params.toString();
+        window.location.href = url;
+      } else {
+        window.location.href = '../../chords/index.html';
+      }
+    }
+    window.addEventListener('load', () => {
+      if (document.referrer.includes('/chords/')) {
+        const url = new URL(document.referrer);
+        const search = url.searchParams.get('q') || '';
+        const filters = { theme: [], performer: [] };
+        ['theme', 'performer'].forEach(key => {
+          const val = url.searchParams.get(key);
+          if (val) filters[key] = val.split(',');
+        });
+        sessionStorage.setItem('lastChordsFilters', JSON.stringify({ search, filters }));
+      }
+    });
+  </script>
+</head>
+<body>
+  <header class="global-nav">
+    <a href="../../tabs/index.html" class="nav-link">Табы для гитары</a>
+    <a href="../../chords/index.html" class="nav-link active">Аккорды для песен</a>
+  </header>
+
+  <main class="song-page">
+    <button onclick="goBackToChords()" class="back-button">← Назад к песням</button>
+    <h1>Осень</h1>
+    <p class="song-meta">Исполнитель: Наутилус Помпилиус</p>
+
+    <div class="lyrics-container">
+     <!-- Куплет 1 -->
+<div class="lyrics-line">
+  <span class="chord-word"><span class="chord">Am</span><span class="word">Круговая </span></span>
+  <span class="chord-word"><span class="chord">Am</span><span class="word">порука </span></span>
+  <span class="chord-word"><span class="chord">F</span><span class="word">мажет, как </span></span>
+  <span class="chord-word"><span class="chord">E</span><span class="word">копоть</span></span>
+</div>
+
+<div class="lyrics-line">
+  <span class="chord-word"><span class="chord">Am</span><span class="word">Я беру </span></span>
+  <span class="chord-word"><span class="chord">Am</span><span class="word">чью-то </span></span>
+  <span class="chord-word"><span class="chord">F</span><span class="word">руку, а </span></span>
+  <span class="chord-word"><span class="chord">E</span><span class="word">чувствую локоть</span></span>
+</div>
+
+<div class="lyrics-line">
+  <span class="chord-word"><span class="chord">Am</span><span class="word">Я ищу </span></span>
+  <span class="chord-word"><span class="chord">Am</span><span class="word">глаза, </span></span>
+  <span class="chord-word"><span class="chord">F</span><span class="word">а чувствую </span></span>
+  <span class="chord-word"><span class="chord">E</span><span class="word">взгляд,</span></span>
+</div>
+
+<div class="lyrics-line">
+  <span class="chord-word"><span class="chord">Am</span><span class="word">Где выше </span></span>
+  <span class="chord-word"><span class="chord">Am</span><span class="word">голов </span></span>
+  <span class="chord-word"><span class="chord">F</span><span class="word">находится </span></span>
+  <span class="chord-word"><span class="chord">E</span><span class="word">зад,</span></span>
+</div>
+
+<div class="lyrics-line">
+  <span class="chord-word"><span class="chord">Am</span><span class="word">За красным </span></span>
+  <span class="chord-word"><span class="chord">Am</span><span class="word">восходом </span></span>
+  <span class="chord-word"><span class="chord">F</span><span class="word">розовый </span></span>
+  <span class="chord-word"><span class="chord">E</span><span class="word">закат.</span></span>
+</div>
+
+
+<div class="lyrics-line">
+  <br>
+</div>
+<!-- Припев -->
+<div class="lyrics-line">
+  <span class="chord-word"><span class="chord">Am</span><span class="word">Скованные </span></span>
+  <span class="chord-word"><span class="chord">Am</span><span class="word">одной </span></span>
+  <span class="chord-word"><span class="chord">F</span><span class="word">цепью, </span></span>
+  <span class="chord-word"><span class="chord">E</span><span class="word"></span></span>
+</div>
+
+<div class="lyrics-line">
+  <span class="chord-word"><span class="chord">Am</span><span class="word">Связанные </span></span>
+  <span class="chord-word"><span class="chord">Am</span><span class="word">одной </span></span>
+  <span class="chord-word"><span class="chord">F</span><span class="word">целью...</span></span>
+  <span class="chord-word"><span class="chord">E</span><span class="word"></span></span>
+</div>
+
+<div class="lyrics-line">
+  <span class="chord-word"><span class="chord">Am</span><span class="word">Скованные </span></span>
+  <span class="chord-word"><span class="chord">Am</span><span class="word">одной </span></span>
+  <span class="chord-word"><span class="chord">F</span><span class="word">цепью, </span></span>
+  <span class="chord-word"><span class="chord">E</span><span class="word"></span></span>
+</div>
+
+<div class="lyrics-line">
+  <span class="chord-word"><span class="chord">Am</span><span class="word">Связанные </span></span>
+  <span class="chord-word"><span class="chord">Am</span><span class="word">одной </span></span>
+  <span class="chord-word"><span class="chord">F</span><span class="word">целью...</span></span>
+  <span class="chord-word"><span class="chord">E</span><span class="word"></span></span>
+</div>
+
+
+<div class="lyrics-line">
+  <br>
+</div>
+
+<!-- Куплет 2 -->
+<div class="lyrics-line">
+  <span class="chord-word"><span class="chord">Am</span><span class="word">Здесь суставы </span></span>
+  <span class="chord-word"><span class="chord">Am</span><span class="word">вялы, </span></span>
+  <span class="chord-word"><span class="chord">F</span><span class="word">а пространства </span></span>
+  <span class="chord-word"><span class="chord">E</span><span class="word">огромны,</span></span>
+</div>
+
+<div class="lyrics-line">
+  <span class="chord-word"><span class="chord">Am</span><span class="word">Здесь составы </span></span>
+  <span class="chord-word"><span class="chord">Am</span><span class="word">смяли </span></span>
+  <span class="chord-word"><span class="chord">F</span><span class="word">чтобы сделать </span></span>
+  <span class="chord-word"><span class="chord">E</span><span class="word">колонны,</span></span>
+</div>
+
+<div class="lyrics-line">
+  <span class="chord-word"><span class="chord">Am</span><span class="word">Одни слова </span></span>
+  <span class="chord-word"><span class="chord">Am</span><span class="word">для </span></span>
+  <span class="chord-word"><span class="chord">F</span><span class="word">кухонь, другие </span></span>
+  <span class="chord-word"><span class="chord">E</span><span class="word">для улиц,</span></span>
+</div>
+
+<div class="lyrics-line">
+  <span class="chord-word"><span class="chord">Am</span><span class="word">Здесь брошены </span></span>
+  <span class="chord-word"><span class="chord">Am</span><span class="word">орлы </span></span>
+  <span class="chord-word"><span class="chord">F</span><span class="word">ради бройлерных </span></span>
+  <span class="chord-word"><span class="chord">E</span><span class="word">куриц,</span></span>
+</div>
+
+<div class="lyrics-line">
+  <span class="chord-word"><span class="chord">Am</span><span class="word">И я держу </span></span>
+  <span class="chord-word"><span class="chord">Am</span><span class="word">равнение </span></span>
+  <span class="chord-word"><span class="chord">F</span><span class="word">даже целуясь </span></span>
+  <span class="chord-word"><span class="chord">E</span><span class="word">на</span></span>
+</div>
+
+
+<div class="lyrics-line">
+  <br>
+</div>
+
+<!-- Припев (повтор) -->
+<div class="lyrics-line">
+  <span class="chord-word"><span class="chord">Am</span><span class="word">Скованные </span></span>
+  <span class="chord-word"><span class="chord">Am</span><span class="word">одной </span></span>
+  <span class="chord-word"><span class="chord">F</span><span class="word">цепью, </span></span>
+  <span class="chord-word"><span class="chord">E</span><span class="word"></span></span>
+</div>
+
+<div class="lyrics-line">
+  <span class="chord-word"><span class="chord">Am</span><span class="word">Связанные </span></span>
+  <span class="chord-word"><span class="chord">Am</span><span class="word">одной </span></span>
+  <span class="chord-word"><span class="chord">F</span><span class="word">целью...</span></span>
+  <span class="chord-word"><span class="chord">E</span><span class="word"></span></span>
+</div>
+
+<div class="lyrics-line">
+  <span class="chord-word"><span class="chord">Am</span><span class="word">Скованные </span></span>
+  <span class="chord-word"><span class="chord">Am</span><span class="word">одной </span></span>
+  <span class="chord-word"><span class="chord">F</span><span class="word">цепью, </span></span>
+  <span class="chord-word"><span class="chord">E</span><span class="word"></span></span>
+</div>
+
+<div class="lyrics-line">
+  <span class="chord-word"><span class="chord">Am</span><span class="word">Связанные </span></span>
+  <span class="chord-word"><span class="chord">Am</span><span class="word">одной </span></span>
+  <span class="chord-word"><span class="chord">F</span><span class="word">целью...</span></span>
+  <span class="chord-word"><span class="chord">E</span><span class="word"></span></span>
+</div>
+
+
+<div class="lyrics-line">
+  <br>
+</div>
+
+<!-- Куплет 3 -->
+<div class="lyrics-line">
+  <span class="chord-word"><span class="chord">Am</span><span class="word">Можно верить </span></span>
+  <span class="chord-word"><span class="chord">Am</span><span class="word">и в </span></span>
+  <span class="chord-word"><span class="chord">F</span><span class="word">отсутствие </span></span>
+  <span class="chord-word"><span class="chord">E</span><span class="word">веры,</span></span>
+</div>
+
+<div class="lyrics-line">
+  <span class="chord-word"><span class="chord">Am</span><span class="word">Можно делать </span></span>
+  <span class="chord-word"><span class="chord">Am</span><span class="word">и в </span></span>
+  <span class="chord-word"><span class="chord">F</span><span class="word">отсутствие </span></span>
+  <span class="chord-word"><span class="chord">E</span><span class="word">дела,</span></span>
+</div>
+
+<div class="lyrics-line">
+  <span class="chord-word"><span class="chord">Am</span><span class="word">Нищие </span></span>
+  <span class="chord-word"><span class="chord">Am</span><span class="word">молятся, </span></span>
+  <span class="chord-word"><span class="chord">F</span><span class="word">молятся </span></span>
+  <span class="chord-word"><span class="chord">E</span><span class="word">на,</span></span>
+</div>
+
+<div class="lyrics-line">
+  <span class="chord-word"><span class="chord">Am</span><span class="word">То что их </span></span>
+  <span class="chord-word"><span class="chord">Am</span><span class="word">нищета </span></span>
+  <span class="chord-word"><span class="chord">F</span><span class="word">гарантирована.</span></span>
+  <span class="chord-word"><span class="chord">E</span><span class="word"></span></span>
+</div>
+
+<div class="lyrics-line">
+  <span class="chord-word"><span class="chord">Am</span><span class="word">Здесь можно </span></span>
+  <span class="chord-word"><span class="chord">Am</span><span class="word">играть </span></span>
+  <span class="chord-word"><span class="chord">F</span><span class="word">про себя </span></span>
+  <span class="chord-word"><span class="chord">E</span><span class="word">на трубе,</span></span>
+</div>
+
+<div class="lyrics-line">
+  <span class="chord-word"><span class="chord">Am</span><span class="word">Но, как не </span></span>
+  <span class="chord-word"><span class="chord">Am</span><span class="word">играй </span></span>
+  <span class="chord-word"><span class="chord">F</span><span class="word">все играешь </span></span>
+  <span class="chord-word"><span class="chord">E</span><span class="word">отбой,</span></span>
+</div>
+
+<div class="lyrics-line">
+  <span class="chord-word"><span class="chord">Am</span><span class="word">И если есть </span></span>
+  <span class="chord-word"><span class="chord">Am</span><span class="word">те, кто </span></span>
+  <span class="chord-word"><span class="chord">F</span><span class="word">приходит к </span></span>
+  <span class="chord-word"><span class="chord">E</span><span class="word">тебе,</span></span>
+</div>
+
+<div class="lyrics-line">
+  <span class="chord-word"><span class="chord">Am</span><span class="word">Найдутся и </span></span>
+  <span class="chord-word"><span class="chord">Am</span><span class="word">те, кто </span></span>
+  <span class="chord-word"><span class="chord">F</span><span class="word">придет за </span></span>
+  <span class="chord-word"><span class="chord">E</span><span class="word">тобой, все также</span></span>
+</div>
+
+
+<div class="lyrics-line">
+  <br>
+</div>
+
+<!-- Припев (финал) -->
+<div class="lyrics-line">
+  <span class="chord-word"><span class="chord">Am</span><span class="word">Скованные </span></span>
+  <span class="chord-word"><span class="chord">Am</span><span class="word">одной </span></span>
+  <span class="chord-word"><span class="chord">F</span><span class="word">цепью, </span></span>
+  <span class="chord-word"><span class="chord">E</span><span class="word"></span></span>
+</div>
+
+  </main>
+</body>
+</html>

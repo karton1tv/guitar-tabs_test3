@@ -1,0 +1,52 @@
+<!DOCTYPE html>
+<html lang="ru">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0"/>
+  <title>Табы для гитары</title>
+  <link rel="stylesheet" href="../assets/css/style.css" />
+</head>
+<body>
+  <!-- Верхнее меню -->
+  <header class="global-nav">
+    <a href="../tabs/index.html" class="nav-link active">Табы для гитары</a>
+    <a href="../chords/index.html" class="nav-link">Аккорды для песен</a>
+  </header>
+
+  <div class="page-layout">
+    <!-- Боковое меню с фильтрами -->
+    <aside class="filters-sidebar">
+      <h3>Сложность</h3>
+      <label><input type="checkbox" data-filter="difficulty" value="absolute-beginner"> Абсолютный новичок</label>
+      <label><input type="checkbox" data-filter="difficulty" value="beginner"> Начинающий</label>
+      <label><input type="checkbox" data-filter="difficulty" value="intermediate"> Средний</label>
+      <label><input type="checkbox" data-filter="difficulty" value="advanced"> Продвинутый</label>
+
+      <h3>Строй</h3>
+      <label><input type="checkbox" data-filter="tuning" value="standard"> Стандартный</label>
+      <label><input type="checkbox" data-filter="tuning" value="half-step-down"> Опущенный на полтона</label>
+      <label><input type="checkbox" data-filter="tuning" value="drop-c"> Drop C</label>
+
+      <h3>Каподастр</h3>
+      <label><input type="checkbox" data-filter="capo" value="with"> С каподастром</label>
+      <label><input type="checkbox" data-filter="capo" value="without"> Без каподастра</label>
+
+      <h3>Жанр</h3>
+      <label><input type="checkbox" data-filter="genre" value="rock"> Рок</label>
+      <label><input type="checkbox" data-filter="genre" value="metal"> Металл</label>
+      <label><input type="checkbox" data-filter="genre" value="pop"> Поп</label>
+      <label><input type="checkbox" data-filter="genre" value="folk"> Фолк</label>
+    </aside>
+
+    <!-- Основной контент -->
+    <main class="content">
+      <h1>Табы для гитары</h1>
+      <div class="songs-grid" id="songs-grid">
+        <!-- Песни будут подгружены сюда -->
+      </div>
+    </main>
+  </div>
+
+  <script src="../assets/js/tabs.js"></script>
+</body>
+</html>

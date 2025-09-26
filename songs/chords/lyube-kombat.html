@@ -1,0 +1,127 @@
+<!DOCTYPE html>
+<html lang="ru">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0"/>
+  <title>Комбат – Любэ | Аккорды</title>
+  <link rel="stylesheet" href="../../assets/css/style.css" />
+  <script>
+    function goBackToChords() {
+      const saved = sessionStorage.getItem('lastChordsFilters');
+      if (saved) {
+        const { search, filters } = JSON.parse(saved);
+        let url = '../../chords/index.html';
+        const params = new URLSearchParams();
+        if (search) params.set('q', search);
+        Object.entries(filters).forEach(([key, values]) => {
+          if (values.length > 0) params.set(key, values.join(','));
+        });
+        if (params.toString()) url += '?' + params.toString();
+        window.location.href = url;
+      } else {
+        window.location.href = '../../chords/index.html';
+      }
+    }
+    window.addEventListener('load', () => {
+      if (document.referrer.includes('/chords/')) {
+        const url = new URL(document.referrer);
+        const search = url.searchParams.get('q') || '';
+        const filters = { theme: [], performer: [] };
+        ['theme', 'performer'].forEach(key => {
+          const val = url.searchParams.get(key);
+          if (val) filters[key] = val.split(',');
+        });
+        sessionStorage.setItem('lastChordsFilters', JSON.stringify({ search, filters }));
+      }
+    });
+  </script>
+</head>
+<body>
+  <header class="global-nav">
+    <a href="../../tabs/index.html" class="nav-link">Табы для гитары</a>
+    <a href="../../chords/index.html" class="nav-link active">Аккорды для песен</a>
+  </header>
+
+  <main class="song-page">
+    <button onclick="goBackToChords()" class="back-button">← Назад к песням</button>
+    <h1>Комбат</h1>
+    <p class="song-meta">Исполнитель: Любэ</p>
+
+    <div class="lyrics-container">
+      <div class="lyrics-line">
+        <span class="chord-word"><span class="chord">Am</span><span class="word">А на войне,</span></span>,
+        <span class="chord-word"><span class="chord">Dm</span><span class="word">как на войне,</span></span>
+      </div>
+
+      <div class="lyrics-line">
+        <span class="chord-word"><span class="chord">Am</span><span class="word">Патроны, </span></span>
+         водка,
+        <span class="chord-word"><span class="chord">F</span><span class="word">махорка </span></span>
+        в цене.
+      </div>
+
+      <div class="lyrics-line">
+        <span class="chord-word"><span class="chord">Dm</span><span class="word">А на войне,</span></span>,
+        <span class="chord-word"><span class="chord">Am</span><span class="word">нелегкий труд,</span></span>
+      </div>
+
+      <div class="lyrics-line">
+        <span class="chord-word"><span class="chord">E</span><span class="word">A </span></span>
+         сам стреляй,
+        <span class="chord-word"><span class="chord">Am</span><span class="word">а </span></span>
+        то - убьют
+      </div>
+
+
+      <div class="lyrics-line">
+        <span class="chord-word"><span class="chord">Dm Am E Am }х2</span><span class="word"></span></span>
+         
+      </div>
+
+      <div class="lyrics-line">
+         <br>
+      </div>
+
+
+
+
+
+      <div class="lyrics-line">
+        <span class="chord-word"><span class="chord">Am</span><span class="word">А на войне,</span></span>,
+        <span class="chord-word"><span class="chord">Dm</span><span class="word">как на войне,</span></span>
+      </div>
+
+      <div class="lyrics-line">
+        <span class="chord-word"><span class="chord">Am</span><span class="word">Подруга </span></span>
+         вспомни
+        <span class="chord-word"><span class="chord">F</span><span class="word">обо </span></span>
+        мне.
+      </div>
+
+      <div class="lyrics-line">
+        <span class="chord-word"><span class="chord">Dm</span><span class="word">А на войне,</span></span>,
+        <span class="chord-word"><span class="chord">Am</span><span class="word">неровен час,</span></span>
+      </div>
+
+      <div class="lyrics-line">
+        <span class="chord-word"><span class="chord">E</span><span class="word">A </span></span>
+         может мы, а 
+        <span class="chord-word"><span class="chord">Am</span><span class="word">может  </span></span>
+        нас
+      </div>
+
+
+      <div class="lyrics-line">
+        <span class="chord-word"><span class="chord">Dm Am E Am }х2</span><span class="word"></span></span>
+         
+      </div>
+
+      <div class="lyrics-line">
+         <br>
+      </div>
+
+
+    </div>
+  </main>
+</body>
+</html>

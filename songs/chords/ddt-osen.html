@@ -1,0 +1,157 @@
+<!DOCTYPE html>
+<html lang="ru">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0"/>
+  <title>Осень – ДДТ | Аккорды</title>
+  <link rel="stylesheet" href="../../assets/css/style.css" />
+  <script>
+    function goBackToChords() {
+      const saved = sessionStorage.getItem('lastChordsFilters');
+      if (saved) {
+        const { search, filters } = JSON.parse(saved);
+        let url = '../../chords/index.html';
+        const params = new URLSearchParams();
+        if (search) params.set('q', search);
+        Object.entries(filters).forEach(([key, values]) => {
+          if (values.length > 0) params.set(key, values.join(','));
+        });
+        if (params.toString()) url += '?' + params.toString();
+        window.location.href = url;
+      } else {
+        window.location.href = '../../chords/index.html';
+      }
+    }
+    window.addEventListener('load', () => {
+      if (document.referrer.includes('/chords/')) {
+        const url = new URL(document.referrer);
+        const search = url.searchParams.get('q') || '';
+        const filters = { theme: [], performer: [] };
+        ['theme', 'performer'].forEach(key => {
+          const val = url.searchParams.get(key);
+          if (val) filters[key] = val.split(',');
+        });
+        sessionStorage.setItem('lastChordsFilters', JSON.stringify({ search, filters }));
+      }
+    });
+  </script>
+</head>
+<body>
+  <header class="global-nav">
+    <a href="../../tabs/index.html" class="nav-link">Табы для гитары</a>
+    <a href="../../chords/index.html" class="nav-link active">Аккорды для песен</a>
+  </header>
+
+  <main class="song-page">
+    <button onclick="goBackToChords()" class="back-button">← Назад к песням</button>
+    <h1>Осень</h1>
+    <p class="song-meta">Исполнитель: ДДТ</p>
+
+    <div class="lyrics-container">
+      <!-- Куплет 1 -->
+<div class="lyrics-line">
+  <span class="chord-word"><span class="chord">Am</span><span class="word">Что такое осень? </span></span>
+  <span class="chord-word"><span class="chord">E</span><span class="word">Это небо</span></span>
+</div>
+
+<div class="lyrics-line">
+  <span class="chord-word"><span class="chord">A7</span><span class="word">Плачущее небо </span></span>
+  <span class="chord-word"><span class="chord">Dm</span><span class="word">под ногами</span></span>
+</div>
+
+<div class="lyrics-line">
+  <span class="chord-word"><span class="chord">Dm</span><span class="word">В лужах разлетаются птицы </span></span>
+  <span class="chord-word"><span class="chord">Am</span><span class="word">с облаками</span></span>
+</div>
+
+<div class="lyrics-line">
+  <span class="chord-word"><span class="chord">E</span><span class="word">Осень, я давно </span></span>
+  <span class="chord-word"><span class="chord">Am</span><span class="word">с тобою </span></span>
+  <span class="chord-word"><span class="chord">A7</span><span class="word">не был.</span></span>
+</div>
+
+<div class="lyrics-line">
+  <span class="chord-word"><span class="chord">Dm</span><span class="word">В лужах разлетаются птицы </span></span>
+  <span class="chord-word"><span class="chord">Am</span><span class="word">с облаками</span></span>
+</div>
+
+<div class="lyrics-line">
+  <span class="chord-word"><span class="chord">E</span><span class="word">Осень, я давно </span></span>
+  <span class="chord-word"><span class="chord">Am</span><span class="word">с тобою не был.</span></span>
+</div>
+
+<!-- Припев -->
+<div class="lyrics-line">
+  <span class="chord-word"><span class="chord">Am</span><span class="word">Осень. </span></span>
+  <span class="chord-word"><span class="chord">F</span><span class="word">В небе </span></span>
+  <span class="chord-word"><span class="chord">Dm</span><span class="word">жгут корабли</span></span>
+</div>
+
+<div class="lyrics-line">
+  <span class="chord-word"><span class="chord">Am</span><span class="word">Осень. </span></span>
+  <span class="chord-word"><span class="chord">F</span><span class="word">Мне бы </span></span>
+  <span class="chord-word"><span class="chord">Dm</span><span class="word">прочь от земли</span></span>
+</div>
+
+<div class="lyrics-line">
+  <span class="chord-word"><span class="chord">Dm</span><span class="word">Там, где </span></span>
+  <span class="chord-word"><span class="chord">E</span><span class="word">в море </span></span>
+  <span class="chord-word"><span class="chord">Am</span><span class="word">тонет </span></span>
+  <span class="chord-word"><span class="chord">F</span><span class="word">печаль</span></span>
+</div>
+
+<div class="lyrics-line">
+  <span class="chord-word"><span class="chord">Dm</span><span class="word">Осень, </span></span>
+  <span class="chord-word"><span class="chord">E</span><span class="word">темная даль.</span></span>
+</div>
+
+<!-- Куплет 2 -->
+<div class="lyrics-line">
+  <span class="chord-word"><span class="chord">Am</span><span class="word">Что такое осень? </span></span>
+  <span class="chord-word"><span class="chord">E</span><span class="word">Это камни</span></span>
+</div>
+
+<div class="lyrics-line">
+  <span class="chord-word"><span class="chord">A7</span><span class="word">Верность над </span></span>
+  <span class="chord-word"><span class="chord">Dm</span><span class="word">чернеющей Невою</span></span>
+</div>
+
+<div class="lyrics-line">
+  <span class="chord-word"><span class="chord">Dm</span><span class="word">Осень, ты напомнила душе </span></span>
+  <span class="chord-word"><span class="chord">Am</span><span class="word">о самом главном</span></span>
+</div>
+
+<div class="lyrics-line">
+  <span class="chord-word"><span class="chord">E</span><span class="word">Осень, я опять </span></span>
+  <span class="chord-word"><span class="chord">Am</span><span class="word">лишен </span></span>
+  <span class="chord-word"><span class="chord">A7</span><span class="word">покоя.</span></span>
+</div>
+
+<!-- Припев (повтор) -->
+<div class="lyrics-line">
+  <span class="chord-word"><span class="chord">Am</span><span class="word">Осень. </span></span>
+  <span class="chord-word"><span class="chord">F</span><span class="word">В небе </span></span>
+  <span class="chord-word"><span class="chord">Dm</span><span class="word">жгут корабли</span></span>
+</div>
+
+<div class="lyrics-line">
+  <span class="chord-word"><span class="chord">Am</span><span class="word">Осень. </span></span>
+  <span class="chord-word"><span class="chord">F</span><span class="word">Мне бы </span></span>
+  <span class="chord-word"><span class="chord">Dm</span><span class="word">прочь от земли</span></span>
+</div>
+
+<div class="lyrics-line">
+  <span class="chord-word"><span class="chord">Dm</span><span class="word">Там, где </span></span>
+  <span class="chord-word"><span class="chord">E</span><span class="word">в море </span></span>
+  <span class="chord-word"><span class="chord">Am</span><span class="word">тонет </span></span>
+  <span class="chord-word"><span class="chord">F</span><span class="word">печаль</span></span>
+</div>
+
+<div class="lyrics-line">
+  <span class="chord-word"><span class="chord">Dm</span><span class="word">Осень, </span></span>
+  <span class="chord-word"><span class="chord">E</span><span class="word">темная даль.</span></span>
+</div>
+    </div>
+  </main>
+</body>
+</html>
